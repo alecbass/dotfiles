@@ -28,20 +28,20 @@ local plugins = {
 	},
 	{
 		"nvim-treesitter/nvim-treesitter",
-		rev = "9a168f6357ed21c3a636e1727bc7d382abc451b8",
+		rev = "0195cd62fa89950f34c0e0d648ea7897ab85d4d3",
 		lazy = false,
 		build = ":TSUpdate",
 	},
-	{ "nvim-treesitter/nvim-treesitter-context", version = "1.0.0" },
+	{
+		"nvim-treesitter/nvim-treesitter-context",
+		rev = "8decd73460d26ef0a0befb745d022dd1fc2c38b8",
+	},
 
-	{ "mbbill/undotree", rev = "02b69aed427b848c4dca483fc5e9524b6019c296" },
+	{ "mbbill/undotree", rev = "ae312c61558ee41316e992d3bae3afea2a77f62c" },
 	{ "tpope/vim-fugitive", rev = "3b753cf8c6a4dcde6edee8827d464ba9b8c4a6f0" },
 
 	-- Lspconfig
-	{ "neovim/nvim-lspconfig", version = "2.11.0" },
-
-	-- Debugging
-	{ "mfussenegger/nvim-dap", version = "0.10.0" },
+	{ "neovim/nvim-lspconfig", version = "2.12.0" },
 
 	-- Colours
 	{
@@ -79,7 +79,7 @@ local plugins = {
 	-- neo-tree
 	{
 		"nvim-neo-tree/neo-tree.nvim",
-		version = "v3.41.0",
+		version = "v3.42.0",
 		dependencies = {
 			"nvim-lua/plenary.nvim",
 			"nvim-tree/nvim-web-devicons", -- not strictly required, but recommended
@@ -421,7 +421,7 @@ local plugins = {
 			"rafamadriz/friendly-snippets",
 		},
 	},
-	{ "rafamadriz/friendly-snippets", rev = "6cd7280adead7f586db6fccbd15d2cac7e2188b9" },
+	{ "rafamadriz/friendly-snippets", rev = "b2ea5c41a150ba72fb656eedb4ed0a86d138d945" },
 	-- Allows luasnip snippets to appear in nvim-cmp
 	{ "saadparwaiz1/cmp_luasnip", rev = "98d9cb5c2c38532bd9bdb481067b20fea8f32e90" },
 
@@ -442,7 +442,7 @@ local plugins = {
 	-- For `plugins/markview.lua` users.
 	{
 		"OXY2DEV/markview.nvim",
-		version = "v28.3.0",
+		version = "v29.0.0",
 		lazy = false,
 
 		-- Completion for `blink.cmp`
