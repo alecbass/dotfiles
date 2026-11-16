@@ -88,24 +88,45 @@ vim.lsp.enable("ruff")
 
 local typescript_dir = os.getenv("LOCAL_TYPESCRIPT_TSDK")
 
-vim.lsp.config("vtsls", {
+vim.lsp.config("tsc", {
 	capabilities = capabilities,
 	settings = {
-		typescript = {
-			tsdk = typescript_dir,
+		["js/ts"] = {
+			implementationsCodeLens = {
+				enabled = true,
+				showOnAllClassMethods = true,
+				showOnInterfaceMethods = true,
+			},
 			inlayHints = {
-				parameterNames = { enabled = "literals" },
-				parameterTypes = { enabled = true },
-				variableTypes = { enabled = true },
-				propertyDeclarationTypes = { enabled = true },
-				functionLikeReturnTypes = { enabled = true },
-				enumMemberValues = { enabled = true },
+				enumMemberValues = {
+					enabled = true,
+				},
+				functionLikeReturnTypes = {
+					enabled = true,
+				},
+				parameterNames = {
+					enabled = "literals",
+					suppressWhenArgumentMatchesName = true,
+				},
+				parameterTypes = {
+					enabled = true,
+				},
+				propertyDeclarationTypes = {
+					enabled = true,
+				},
+				variableTypes = {
+					enabled = true,
+				},
+			},
+			referencesCodeLens = {
+				enabled = true,
+				showOnAllFunctions = true,
 			},
 		},
 		autoUseWorkspaceTsdk = true,
 	},
 })
-vim.lsp.enable("vtsls")
+vim.lsp.enable("tsc")
 
 local js_formatter = os.getenv("CONFORM_JAVASCRIPT_FORMATTER")
 
