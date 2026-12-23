@@ -427,3 +427,16 @@ vim.lsp.enable("nixd")
 -- YAML
 --
 vim.lsp.enable("yamlls")
+
+--
+-- CMake
+--
+vim.lsp.config("cmake-guru", {
+	cmd = {
+		"cmake-guru",
+		"--enable-linter",
+	},
+	filetypes = { "cmake" },
+})
+
+vim.lsp.enable("cmake-guru")
